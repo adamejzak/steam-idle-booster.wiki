@@ -18,9 +18,9 @@ On Windows the recommended way is to use the **prebuilt GUI executable (`SteamId
 
 ## Useful links
 
-- GitHub repository: `https://github.com/adamejzak/steam-idle-booster`
-- Getting Started page: `[[Getting Started]]`
-- Configuration page: `[[Configuration]]`
+- **GitHub repository**: [`adamejzak/steam-idle-booster`](https://github.com/adamejzak/steam-idle-booster)
+- **Getting Started**: [Getting Started](https://github.com/adamejzak/steam-idle-booster/wiki/Getting-Started)
+- **Configuration**: [Configuration](https://github.com/adamejzak/steam-idle-booster/wiki/Configuration)
 
 
 
