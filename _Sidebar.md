@@ -8,8 +8,8 @@
 
 ## 🇬🇧 Navigation
 
-- [[Home-EN\|Home]]
-- [[Getting-Started-EN\|Getting Started]]
-- [[Configuration-EN\|Configuration]]
+- [[Home\|Home]]
+- [[Getting-Started\|Getting Started]]
+- [[Configuration\|Configuration]]
 
 
