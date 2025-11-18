@@ -1,14 +1,7 @@
-## Język / Language
-
-- [[🇵🇱 Polski\|Strona główna]]
-- [[🇬🇧 English\|Home]]
-
----
-
 ## 🇵🇱 Nawigacja
 
-- [[Home\|Strona główna]]
-- [[Getting-Started\|Początek]]
+- [[Strona główna\|Strona główna]]
+- [[Instalacja\|Instalacja]]
 - [[Konfiguracja]]
 - [[FAQ]]
 
