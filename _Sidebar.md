@@ -9,7 +9,7 @@
 ## 🇬🇧 Navigation
 
 - [[Home\|Home]]
-- [[Getting-Started\|Getting Started]]
+- [[Getting Started\|Getting Started]]
 - [[Configuration\|Configuration]]
 
 
