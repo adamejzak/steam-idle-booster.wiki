@@ -14,7 +14,6 @@ Na Windows rekomendowany jest **gotowy plik wykonywalny GUI (`SteamIdleBooster-w
 - Idlowanie do **33 gier** jednocześnie.
 - CLI z menu tekstowym oraz GUI z kartami i logami.
 - Integracja ze Steam Web API (import gier z biblioteki).
-- Przechowywanie login key w osobnym katalogu (`.steam_credentials`).
 
 
 ## Przydatne linki
