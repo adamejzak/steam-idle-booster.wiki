@@ -1,3 +1,5 @@
+# Instalacja
+
 Ta strona przeprowadzi Cię przez **wymagania**, **instalację** i **pierwsze uruchomienie** Steam Idle Booster – zarówno w wersji CLI, jak i GUI.
 
 ## Wymagania systemowe
