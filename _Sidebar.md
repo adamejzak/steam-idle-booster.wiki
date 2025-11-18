@@ -1,7 +1,7 @@
 ## Język / Language
 
-- [[Strona główna\|🇵🇱 Polski]]
-- [[Home\|🇬🇧 English]]
+- [[🇵🇱 Polski\|Strona główna]]
+- [[🇬🇧 English\|Home]]
 
 ---
 
