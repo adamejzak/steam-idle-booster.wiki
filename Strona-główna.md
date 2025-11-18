@@ -18,8 +18,8 @@ Na Windows rekomendowany jest **gotowy plik wykonywalny GUI (`SteamIdleBooster-w
 
 ## Przydatne linki
 
-- Repozytorium GitHub: `https://github.com/adamejzak/steam-idle-booster`
-- Strona Getting Started: `[[Początek]]`
-- Strona Konfiguracja: `[[Konfiguracja]]`
+- **Repozytorium GitHub**: [`adamejzak/steam-idle-booster`](https://github.com/adamejzak/steam-idle-booster)
+- **Instalacja**: [Instalacja](https://github.com/adamejzak/steam-idle-booster/wiki/Instalacja)
+- **Konfiguracja**: [Konfiguracja](https://github.com/adamejzak/steam-idle-booster/wiki/Konfiguracja)
 
 
